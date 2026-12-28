@@ -2,7 +2,7 @@
  "dataset": "recalls",
  "actor": "product-recall-feed",
  "storeUrl": "https://apify.com/owlabee/product-recall-feed",
- "generatedAt": "2026-12-21T03:18:21.716Z",
+ "generatedAt": "2026-12-28T03:20:27.646Z",
  "runStatus": "SUCCEEDED",
  "inputs": [
   {
@@ -35,108 +35,439 @@
   }
  ],
  "sourcesFailed": [],
- "count": 54,
+ "count": 51,
  "records": [
   {
-   "agency": "HC",
+   "agency": "TC",
    "source": "health-canada",
    "jurisdiction": "CA",
-   "recallId": "83135",
-   "date": "2026-12-18",
-   "title": "TheraTears Lubricant Eye Drops recalled due to risk of infection",
-   "productType": "Drugs",
-   "productCategory": "drug",
-   "hazard": "Contamination",
+   "recallId": "83198",
+   "date": "2026-12-24",
+   "title": "Transport Canada Recall - 2026615 - FORD",
+   "productType": "Car",
+   "productCategory": "vehicle",
+   "hazard": "Lights And Instruments",
    "hazardCategories": [
-    "contamination"
+    "other"
    ],
-   "classification": "Type I",
-   "severity": "high",
-   "url": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection"
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/transport-canada-recall-2026615-ford"
+  },
+  {
+   "agency": "OPSS",
+   "source": "uk-opss",
+   "jurisdiction": "GB",
+   "recallId": "2612-0229",
+   "date": "2026-12-24",
+   "title": "Product Safety Report: JAMES In-Home Locators (2612-0229)",
+   "productType": "Electrical appliances equipment",
+   "productCategory": "consumer-product",
+   "hazard": "Product Safety Report for JAMES In-Home Locators presenting a risk of fire.",
+   "hazardCategories": [
+    "fire"
+   ],
+   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-james-in-home-locators-2612-0229"
   },
   {
    "agency": "CFIA",
    "source": "health-canada",
    "jurisdiction": "CA",
-   "recallId": "83133",
-   "date": "2026-12-18",
-   "title": "XQ brand Spicy Chili Sauce recalled due to undeclared sesame",
-   "productType": "Condiments",
+   "recallId": "83184",
+   "date": "2026-12-24",
+   "title": "Terra Coffee brand Marshmallow Bliss Hot Chocolate recalled due to undeclared soy",
+   "productType": "Non-alcoholic",
    "productCategory": "food",
-   "hazard": "Sesame seeds",
+   "hazard": "Soy",
    "hazardCategories": [
     "undeclared-allergen"
    ],
    "classification": "Class 1",
    "severity": "high",
-   "url": "https://recalls-rappels.canada.ca/en/alert-recall/xq-brand-spicy-chili-sauce-recalled-due-undeclared-sesame"
-  },
-  {
-   "agency": "HC",
-   "source": "health-canada",
-   "jurisdiction": "CA",
-   "recallId": "83129",
-   "date": "2026-12-18",
-   "title": "Health Canada warns that infant self-feeding devices previously available on Wish.com may pose choking and aspiration hazards",
-   "productType": "Specialized products",
-   "productCategory": "consumer-product",
-   "hazard": "Choking hazard - Aspiration hazard",
-   "hazardCategories": [
-    "choking"
-   ],
-   "url": "https://recalls-rappels.canada.ca/en/alert-recall/health-canada-warns-infant-self-feeding-devices-previously-available-wishcom-may-pose"
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/terra-coffee-brand-marshmallow-bliss-hot-chocolate-recalled-due-undeclared-soy"
   },
   {
    "agency": "CFIA",
    "source": "health-canada",
    "jurisdiction": "CA",
-   "recallId": "83125",
-   "date": "2026-12-18",
-   "title": "Dal & Chal brand Butter Chicken Curry recalled due to undeclared peanut and mustard",
-   "productType": "Multiple food items",
+   "recallId": "83183",
+   "date": "2026-12-24",
+   "title": "Motley Que brand Maple Fixx BBQ Rub and Heavy Hands Hank brand Sweet Rub BBQ Rub recalled due to undeclared wheat",
+   "productType": "Condiments",
    "productCategory": "food",
-   "hazard": "Peanut - Mustard",
+   "hazard": "Wheat",
    "hazardCategories": [
     "undeclared-allergen"
    ],
-   "classification": "Class 2",
+   "classification": "Class 1",
+   "severity": "high",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/motley-que-brand-maple-fixx-bbq-rub-and-heavy-hands-hank-brand-sweet-rub-bbq-rub"
+  },
+  {
+   "agency": "HC",
+   "source": "health-canada",
+   "jurisdiction": "CA",
+   "recallId": "83182",
+   "date": "2026-12-24",
+   "title": "Nitrogen NF: Affected lot was released to market without adequate testing.",
+   "productType": "Drugs",
+   "productCategory": "drug",
+   "hazard": "Other",
+   "hazardCategories": [
+    "other"
+   ],
+   "classification": "Type III",
+   "severity": "low",
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/nitrogen-nf-affected-lot-was-released-market-without-adequate-testing"
+  },
+  {
+   "agency": "HC",
+   "source": "health-canada",
+   "jurisdiction": "CA",
+   "recallId": "83180",
+   "date": "2026-12-24",
+   "title": "Rhinorinse by Rhinoclear: One lot recalled due to bacterial contamination",
+   "productType": "Health products - Natural health products",
+   "productCategory": "drug",
+   "hazard": "Contamination",
+   "hazardCategories": [
+    "pathogen",
+    "contamination"
+   ],
+   "classification": "Type II",
    "severity": "medium",
-   "url": "https://recalls-rappels.canada.ca/en/alert-recall/dal-chal-brand-butter-chicken-curry-recalled-due-undeclared-peanut-and-mustard"
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/rhinorinse-rhinoclear-one-lot-recalled-due-bacterial-contamination"
+  },
+  {
+   "agency": "HC",
+   "source": "health-canada",
+   "jurisdiction": "CA",
+   "recallId": "83155",
+   "date": "2026-12-24",
+   "title": "Baby Toys Xylophone recalled due to choking and laceration hazards",
+   "productType": "Toys and games",
+   "productCategory": "consumer-product",
+   "hazard": "Choking hazard - Laceration hazard",
+   "hazardCategories": [
+    "choking",
+    "cuts"
+   ],
+   "url": "https://recalls-rappels.canada.ca/en/alert-recall/baby-toys-xylophone-recalled-due-choking-and-laceration-hazards"
+  },
+  {
+   "agency": "OPSS",
+   "source": "uk-opss",
+   "jurisdiction": "GB",
+   "recallId": "2612-0208",
+   "date": "2026-12-23",
+   "title": "Product Safety Report: Owlet Baby Monitors OC1A, OC2A, and OC3A (2612-0208)",
+   "productType": "Childcare articles childrens equipment",
+   "productCategory": "consumer-product",
+   "hazard": "Product Safety Report for Owlet Baby Monitors OC1A, OC2A, and OC3A presenting a risk of strangulation.",
+   "hazardCategories": [
+    "strangulation"
+   ],
+   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-owlet-baby-monitors-oc1a-oc2a-and-oc3a-2612-0208"
+  },
+  {
+   "agency": "OPSS",
+   "source": "uk-opss",
+   "jurisdiction": "GB",
+   "recallId": "2611-0041",
+   "date": "2026-12-23",
+   "title": "Product Safety Report: Feytory Cordless Chainsaw (2611-0041)",
+   "productType": "Machinery",
+   "productCategory": "consumer-product",
+   "hazard": "Product Safety Report for Feytory Cordless Chainsaw presenting a serious risk of electric shock.",
+   "hazardCategories": [
+    "electric-shock"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-feytory-cordless-chainsaw-2611-0041"
+  },
+  {
+   "agency": "EC",
+   "source": "eu-safety-gate",
+   "jurisdiction": "EU",
+   "recallId": "SR/03923/26",
+   "date": "2026-12-23",
+   "title": "Passenger car: Renault KANGOO III",
+   "productType": "Motor vehicles",
+   "productCategory": "vehicle",
+   "hazard": "Injuries: Due to a welding defect, the third-row rear seats may not be properly secured to the seat track. As a result, the seats could move out of position during hard braking or a collision, increasing the risk of injury to vehicle occup…",
+   "hazardCategories": [
+    "injury",
+    "regulatory-violation"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "firm": "Renault",
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120317"
+  },
+  {
+   "agency": "OPSS",
+   "source": "uk-opss",
+   "jurisdiction": "GB",
+   "recallId": "2612-0194",
+   "date": "2026-12-22",
+   "title": "Product Recall: BS 100S Portable Table Top Gas Cooker sold via eBay (2612-0194)",
+   "productType": "Gas appliances and components",
+   "productCategory": "consumer-product",
+   "hazard": "Product Recall for BS 100S Portable Table Top Gas Cooker presenting a serious risk of burns and fire.",
+   "hazardCategories": [
+    "burns",
+    "fire"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-bs-100s-portable-table-top-gas-cooker-sold-via-ebay-2612-0194"
+  },
+  {
+   "agency": "OPSS",
+   "source": "uk-opss",
+   "jurisdiction": "GB",
+   "recallId": "2612-0180",
+   "date": "2026-12-22",
+   "title": "Product Safety Report: Qreate Electric Bike City Pro V2.0 (2612-0180)",
+   "productType": "Hobby sports equipment",
+   "productCategory": "consumer-product",
+   "hazard": "Product Safety Report for Qreate Electric Bike City Pro V2.0 presenting a risk of fire.",
+   "hazardCategories": [
+    "fire"
+   ],
+   "classification": "High risk",
+   "severity": "high",
+   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-qreate-electric-bike-city-pro-v2-dot-0-2612-0180"
+  },
+  {
+   "agency": "OPSS",
+   "source": "uk-opss",
+   "jurisdiction": "GB",
+   "recallId": "2612-0172",
+   "date": "2026-12-22",
+   "title": "Product Safety Report: HT Nail Dryer, WC-001 (2612-0172)",
+   "productType": "Electrical appliances equipment",
+   "productCategory": "consumer-product",
+   "hazard": "Product Safety Report for HT Nail Dryer, WC-001 presenting a serious risk of electric shock and fire.",
+   "hazardCategories": [
+    "fire",
+    "electric-shock"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-ht-nail-dryer-wc-001-2612-0172"
   },
   {
    "agency": "MHRA",
    "source": "uk-mhra",
    "jurisdiction": "GB",
-   "recallId": "NatPSA/2026/008/MHRA",
-   "date": "2026-12-18",
-   "title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/…",
-   "productType": "National patient safety",
-   "productCategory": "drug",
-   "hazard": "Ennogen IP Ltd is recalling two batches of Uniphyllin 200 mg tablets, batches 10029464 and 10029465, as a precaution following stability testing that identified faster than expected drug release.",
+   "recallId": "mhra-safety-roundup-december-2026",
+   "date": "2026-12-22",
+   "title": "MHRA Safety Roundup: December 2026",
+   "productType": "Mhra safety round up",
+   "hazard": "Summary of the latest safety advice for medicines and medical device users",
    "hazardCategories": [
     "other"
    ],
-   "classification": "Class 1",
-   "severity": "high",
-   "url": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m"
+   "url": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-december-2026"
   },
   {
    "agency": "FSA",
    "source": "uk-fsa",
    "jurisdiction": "GB",
-   "recallId": "FSA-AA-56-2026-update-1",
-   "date": "2026-12-18",
-   "title": "Update 1 - Pladis recalls various snack products because of undeclared milk",
+   "recallId": "FSA-FAFA-04-2026",
+   "date": "2026-12-22",
+   "title": "Food Alert \"For Action\": To Food Businesses and Consumers who have purchased and sold Bad Manners Vodka",
+   "productType": "Food alert for action",
+   "productCategory": "food",
+   "hazard": "Bad Manners Vodka may contain Isopropyl alcohol, an industrial solvent that is not intended for human consumption and is not safe to drink.\nDrinking the product could lead to Isopropyl alcohol poisoning, which may cause nausea, vomiting, h…",
+   "hazardCategories": [
+    "chemical"
+   ],
+   "classification": "FAFA",
+   "severity": "high",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-fafa-04-2026"
+  },
+  {
+   "agency": "FSA",
+   "source": "uk-fsa",
+   "jurisdiction": "GB",
+   "recallId": "FSA-AA-63-2026",
+   "date": "2026-12-22",
+   "title": "Nestlé recalls Walnut Whip 6 Pack because of undeclared egg",
    "productType": "Allergy alert",
    "productCategory": "food",
-   "hazard": "Allergens: Milk\nThese products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents.",
+   "hazard": "This product contains egg making it a possible health risk for anyone with an allergy or intolerance to egg.",
    "hazardCategories": [
     "undeclared-allergen"
    ],
    "classification": "AA",
    "severity": "high",
-   "firm": "Update 1 - Pladis",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
+   "firm": "Nestlé",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-63-2026"
+  },
+  {
+   "agency": "EC",
+   "source": "eu-safety-gate",
+   "jurisdiction": "EU",
+   "recallId": "SR/03991/26",
+   "date": "2026-12-22",
+   "title": "Remote control: Unknown Fjärrkontroll",
+   "productType": "Electrical appliances and equipment",
+   "productCategory": "consumer-product",
+   "hazard": "Environment: The solders in the product have an excessive concentration  of lead (measured value: 81% by weight). Lead poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction o…",
+   "hazardCategories": [
+    "regulatory-violation",
+    "environment"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "firm": "Unknown",
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120458"
+  },
+  {
+   "agency": "EC",
+   "source": "eu-safety-gate",
+   "jurisdiction": "EU",
+   "recallId": "SR/03990/26",
+   "date": "2026-12-22",
+   "title": "Soft toy: Disney Zootopia Vinyl plush Toy",
+   "productType": "Toys",
+   "productCategory": "consumer-product",
+   "hazard": "Chemical, Environment: The plastic face has excessive concentrations of short chain chlorinated paraffins (SCCPs), dibutyl phthalate (DBP) and bis(2-ethylhexyl) phthalate (DEHP) (measured values: up to 8.78%, 1.19% and 3.58% by weight, res…",
+   "hazardCategories": [
+    "chemical",
+    "regulatory-violation",
+    "environment"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "firm": "Disney Zootopia",
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120429"
+  },
+  {
+   "agency": "EC",
+   "source": "eu-safety-gate",
+   "jurisdiction": "EU",
+   "recallId": "SR/03989/26",
+   "date": "2026-12-22",
+   "title": "Outdoor cushions: Beliani Outdoor cushions",
+   "productType": "Furniture",
+   "productCategory": "consumer-product",
+   "hazard": "Chemical, Environment: The product contains perfluorocarboxylic acid related compounds (C9-C14 PFCA related compounds) and perfluorooctanoic acid related compounds (PFOA-related substances) (total measured value up to 3.8 mg/kg). These sub…",
+   "hazardCategories": [
+    "chemical",
+    "regulatory-violation",
+    "environment"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "firm": "Beliani",
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120450"
+  },
+  {
+   "agency": "EC",
+   "source": "eu-safety-gate",
+   "jurisdiction": "EU",
+   "recallId": "SR/03988/26",
+   "date": "2026-12-22",
+   "title": "Remote control: Fjärrkontroll",
+   "productType": "Electrical appliances and equipment",
+   "productCategory": "consumer-product",
+   "hazard": "Environment: Solders in the product contain excessive amounts of lead ( measured value 18 %). Lead poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain…",
+   "hazardCategories": [
+    "regulatory-violation",
+    "environment"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120457"
+  },
+  {
+   "agency": "EC",
+   "source": "eu-safety-gate",
+   "jurisdiction": "EU",
+   "recallId": "SR/03987/26",
+   "date": "2026-12-22",
+   "title": "Ring: 1 st Vintage Fashion Skull Claw Ring",
+   "productType": "Jewellery",
+   "productCategory": "consumer-product",
+   "hazard": "Chemical: The product has an excessive concentration of cadmium (measured value: 86.6 % by weight).Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product…",
+   "hazardCategories": [
+    "chemical",
+    "regulatory-violation"
+   ],
+   "classification": "Serious risk",
+   "severity": "high",
+   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120468"
+  },
+  {
+   "agency": "NHTSA",
+   "source": "nhtsa",
+   "jurisdiction": "US",
+   "recallId": "26V834000",
+   "date": "2026-12-18",
+   "title": "Incorrect Tire Size and/or GAWR on Labels/FMVSS 110",
+   "productType": "Vehicle — EQUIPMENT",
+   "productCategory": "vehicle",
+   "hazard": "Referencing incorrect information can result in installing the wrong size replacement tires or overloading the trailer, increasing the risk of a crash.",
+   "hazardCategories": [
+    "crash"
+   ],
+   "severity": "medium",
+   "firm": "Jayco, Inc.",
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V834000"
+  },
+  {
+   "agency": "NHTSA",
+   "source": "nhtsa",
+   "jurisdiction": "US",
+   "recallId": "26V835000",
+   "date": "2026-12-18",
+   "title": "Incorrect Tire Size and/or GAWR on Labels/FMVSS 110",
+   "productType": "Vehicle — EQUIPMENT",
+   "productCategory": "vehicle",
+   "hazard": "Referencing incorrect information can result in installing the wrong size replacement tires or overloading the trailer, increasing the risk of a crash.",
+   "hazardCategories": [
+    "crash"
+   ],
+   "severity": "medium",
+   "firm": "Highland Ridge RV",
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V835000"
+  },
+  {
+   "agency": "NHTSA",
+   "source": "nhtsa",
+   "jurisdiction": "US",
+   "recallId": "26V836000",
+   "date": "2026-12-18",
+   "title": "Electrical Shock Risk from Excess Protective Sleeve Hose Covering",
+   "productType": "Vehicle — EQUIPMENT",
+   "productCategory": "vehicle",
+   "hazard": "A nylon hose protection sleeve that crosses the insulating section can conduct electricity, increasing the risk of electrical shock and injury.",
+   "hazardCategories": [
+    "injury",
+    "electric-shock"
+   ],
+   "severity": "medium",
+   "firm": "Altec Industries, Inc.",
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V836000"
+  },
+  {
+   "agency": "NHTSA",
+   "source": "nhtsa",
+   "jurisdiction": "US",
+   "recallId": "26V837000",
+   "date": "2026-12-18",
+   "title": "Rearview Camera Image May Not Display/FMVSS 111",
+   "productType": "Vehicle — BACK OVER PREVENTION",
+   "productCategory": "vehicle",
+   "hazard": "A distorted or missing rearview camera image can reduce the driver's view of what is behind the vehicle, increasing the risk of a crash.",
+   "hazardCategories": [
+    "crash"
+   ],
+   "severity": "medium",
+   "firm": "Winnebago Industries, Inc.",
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V837000"
   },
   {
    "agency": "CPSC",
@@ -248,753 +579,367 @@
    "url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards"
   },
   {
-   "agency": "OPSS",
-   "source": "uk-opss",
-   "jurisdiction": "GB",
-   "recallId": "2612-0118",
-   "date": "2026-12-17",
-   "title": "Product Recall: Tesco F&F Home Gingerbread House (2612-0118)",
-   "productType": "Household decorative articles",
-   "productCategory": "consumer-product",
-   "hazard": "Product Recall for Tesco F&F Home Gingerbread House presenting a risk of fire and burns.",
-   "hazardCategories": [
-    "burns",
-    "fire"
-   ],
-   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-tesco-f-and-f-home-gingerbread-house-2612-0118"
-  },
-  {
-   "agency": "OPSS",
-   "source": "uk-opss",
-   "jurisdiction": "GB",
-   "recallId": "2612-0115",
-   "date": "2026-12-17",
-   "title": "Product Safety Report: Fitwalk Treadmill (2612-0115)",
-   "productType": "Hobby sports equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Product Safety Report for Fitwalk Treadmill presenting a risk of injuries.",
-   "hazardCategories": [
-    "injury"
-   ],
-   "classification": "High risk",
-   "severity": "high",
-   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-fitwalk-treadmill-2612-0115"
-  },
-  {
-   "agency": "OPSS",
-   "source": "uk-opss",
-   "jurisdiction": "GB",
-   "recallId": "2612-0101",
-   "date": "2026-12-17",
-   "title": "Product Safety Report: MaiRide Electric Bicycle Q7 (2612-0101)",
-   "productType": "Hobby sports equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Product Safety Report for MaiRide Electric Bicycle Q7 presenting a serious risk of fire and electric shock.",
-   "hazardCategories": [
-    "fire",
-    "electric-shock"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-mairide-electric-bicycle-q7-2612-0101"
-  },
-  {
-   "agency": "OPSS",
-   "source": "uk-opss",
-   "jurisdiction": "GB",
-   "recallId": "2611-0207",
-   "date": "2026-12-17",
-   "title": "Product Recall: Yuchao Toy Soft Gun (2611-0207)",
-   "productType": "Toys",
-   "productCategory": "consumer-product",
-   "hazard": "Product Recall for Yuchao Toy Soft Gun presenting a serious risk of injuries and asphyxiation.",
-   "hazardCategories": [
-    "injury",
-    "suffocation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-yuchao-toy-soft-gun-2611-0207"
-  },
-  {
-   "agency": "HC",
-   "source": "health-canada",
-   "jurisdiction": "CA",
-   "recallId": "83126",
-   "date": "2026-12-17",
-   "title": "FARAWAVE™ Pulsed Field Ablation Catheters",
-   "productType": "Cardiovascular",
-   "productCategory": "medical-device",
-   "hazard": "Sterility",
-   "hazardCategories": [
-    "sterility"
-   ],
-   "classification": "Type II",
-   "severity": "medium",
-   "url": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters"
-  },
-  {
-   "agency": "OPSS",
-   "source": "uk-opss",
-   "jurisdiction": "GB",
-   "recallId": "2608-0241",
-   "date": "2026-12-17",
-   "title": "Product Safety Report: Crazy Monsters PU Squishy Toys (2608-0241)",
-   "productType": "Toys",
-   "productCategory": "consumer-product",
-   "hazard": "Product Safety Report for Crazy Monsters PU Squishy Toys presenting a risk of choking and asphyxiation.",
-   "hazardCategories": [
-    "choking",
-    "suffocation"
-   ],
-   "classification": "High risk",
-   "severity": "high",
-   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-crazy-monsters-pu-squishy-toys-2608-0241"
-  },
-  {
-   "agency": "HC",
-   "source": "health-canada",
-   "jurisdiction": "CA",
-   "recallId": "83123",
-   "date": "2026-12-17",
-   "title": "Multi-Purpose Parts Cleaner & Degreaser and Sure Start Premium Starting Fluid recalled due to flammability hazard",
-   "productType": "Chemicals",
-   "productCategory": "consumer-product",
-   "hazard": "Flammability hazard",
-   "hazardCategories": [
-    "fire"
-   ],
-   "url": "https://recalls-rappels.canada.ca/en/alert-recall/multi-purpose-parts-cleaner-degreaser-and-sure-start-premium-starting-fluid-recalled"
-  },
-  {
-   "agency": "MHRA",
-   "source": "uk-mhra",
-   "jurisdiction": "GB",
-   "recallId": "EL(26)A/57",
-   "date": "2026-12-17",
-   "title": "Class 4 Medicines Defect Notification: Thornton & Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
-   "productType": "Medicines recall notification",
-   "productCategory": "drug",
-   "hazard": "Thornton & Ross Ltd has notified the MHRA of a potential risk of visible fibres (particles) in Bortezomib solution for injection (1.4mL vial) batch 262068K.\nDue to a shortage of product on the market, this batch will remain available to as…",
-   "hazardCategories": [
-    "other"
-   ],
-   "classification": "Class 4",
-   "severity": "low",
-   "firm": "Thornton & Ross Ltd (trading as STADA)",
-   "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57"
-  },
-  {
-   "agency": "FSA",
-   "source": "uk-fsa",
-   "jurisdiction": "GB",
-   "recallId": "FSA-AA-62-2026",
-   "date": "2026-12-17",
-   "title": "Krispy Kreme recalls Cookies and Kreme Doughnuts because of undeclared milk",
-   "productType": "Allergy alert",
-   "productCategory": "food",
-   "hazard": "Milk\nThis product contains milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents.",
-   "hazardCategories": [
-    "undeclared-allergen"
-   ],
-   "classification": "AA",
-   "severity": "high",
-   "firm": "Krispy Kreme",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
-  },
-  {
-   "agency": "FSA",
-   "source": "uk-fsa",
-   "jurisdiction": "GB",
-   "recallId": "FSA-AA-61-2026",
-   "date": "2026-12-17",
-   "title": "TK Maxx recalls Madam Hong Soft Dried Papaya because of undeclared sulphites",
-   "productType": "Allergy alert",
-   "productCategory": "food",
-   "hazard": "Sulphites\nThis product contains sulphites making it a possible health risk for anyone with a sensitivity to sulphur dioxide or sulphites.",
-   "hazardCategories": [
-    "undeclared-allergen"
-   ],
-   "classification": "AA",
-   "severity": "high",
-   "firm": "TK Maxx",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026"
-  },
-  {
-   "agency": "EC",
-   "source": "eu-safety-gate",
-   "jurisdiction": "EU",
-   "recallId": "SR/03767/26",
-   "date": "2026-12-17",
-   "title": "Educational toy: Montessori Activity Board / Montessori Busy Book",
-   "productType": "Toys",
-   "productCategory": "consumer-product",
-   "hazard": "Choking, Strangulation: The product has small parts (buttons; shoelace clip; zipper pull and velcro discs) that can easily detach. A small child may put them in the mouth and choke. Additionally, the toy has a red shoelace attached to it w…",
-   "hazardCategories": [
-    "choking",
-    "strangulation",
-    "regulatory-violation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120103"
-  },
-  {
-   "agency": "EC",
-   "source": "eu-safety-gate",
-   "jurisdiction": "EU",
-   "recallId": "SR/03712/26",
-   "date": "2026-12-17",
-   "title": "Oil lamp: Peri Living Oil lamp green twin",
-   "productType": "Lighting equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Chemical: The oil lamp is unstable and may easily overturn, while the closing cap does not adequately prevent the oil from spilling out. As a result, users and children could swallow the oil or inhale it into their lungs, leading to poison…",
-   "hazardCategories": [
-    "chemical",
-    "regulatory-violation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "firm": "Peri Living",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120054"
-  },
-  {
-   "agency": "EC",
-   "source": "eu-safety-gate",
-   "jurisdiction": "EU",
-   "recallId": "SR/03701/26",
-   "date": "2026-12-17",
-   "title": "Oil lamp: Peri Living Oil lamp Candleholder",
-   "productType": "Lighting equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Chemical: The oil lamp is unstable and may easily overturn, while the closing cap does not adequately prevent the oil from spilling out. As a result, users and children could swallow the oil or inhale it into their lungs, leading to poison…",
-   "hazardCategories": [
-    "chemical",
-    "regulatory-violation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "firm": "Peri Living",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120052"
-  },
-  {
-   "agency": "EC",
-   "source": "eu-safety-gate",
-   "jurisdiction": "EU",
-   "recallId": "SR/03700/26",
-   "date": "2026-12-17",
-   "title": "Oil lamp: Peri Living Round Smoke",
-   "productType": "Lighting equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Chemical: The oil lamp is unstable and may easily overturn, while the closing cap does not adequately prevent the oil from spilling out. As a result, users and children could swallow the oil or inhale it into their lungs, leading to poison…",
-   "hazardCategories": [
-    "chemical",
-    "regulatory-violation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "firm": "Peri Living",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120049"
-  },
-  {
-   "agency": "EC",
-   "source": "eu-safety-gate",
-   "jurisdiction": "EU",
-   "recallId": "SR/03699/26",
-   "date": "2026-12-17",
-   "title": "Oil lamp: AKI Aki Azure",
-   "productType": "Lighting equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Chemical: The oil lamp is unstable and may easily overturn, while the closing cap does not adequately prevent the oil from spilling out. As a result, users and children could swallow the oil or inhale it into their lungs, leading to poison…",
-   "hazardCategories": [
-    "chemical",
-    "regulatory-violation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "firm": "AKI",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120046"
-  },
-  {
    "agency": "NHTSA",
    "source": "nhtsa",
    "jurisdiction": "US",
-   "recallId": "26V824000",
-   "date": "2026-12-16",
-   "title": "Inverter Fastener May Loosen and Cause a Loss of Drive Power",
-   "productType": "Vehicle — ELECTRICAL SYSTEM",
-   "productCategory": "vehicle",
-   "hazard": "A loss of drive power increases the risk of a crash.",
-   "hazardCategories": [
-    "crash"
-   ],
-   "severity": "medium",
-   "firm": "Hexagon Purus Systems USA LLC",
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V824000"
-  },
-  {
-   "agency": "OPSS",
-   "source": "uk-opss",
-   "jurisdiction": "GB",
-   "recallId": "2612-0109",
-   "date": "2026-12-16",
-   "title": "Product Recall: Bakfiets.nl Electric Cargo Bike (2612-0109)",
-   "productType": "Hobby sports equipment",
-   "productCategory": "consumer-product",
-   "hazard": "Product Recall for Bakfiets.nl Electric Cargo Bike presenting a risk of injuries.",
-   "hazardCategories": [
-    "injury"
-   ],
-   "url": "https://www.gov.uk/product-safety-alerts-reports-recalls/product-recall-bakfiets-dot-nl-electric-cargo-bike-2612-0109"
-  },
-  {
-   "agency": "MHRA",
-   "source": "uk-mhra",
-   "jurisdiction": "GB",
-   "recallId": "EL(26)A/56",
-   "date": "2026-12-16",
-   "title": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
-   "productType": "Medicines recall notification",
-   "productCategory": "drug",
-   "hazard": "Xeal Pharmaceuticals has informed the MHRA of a manufacturing formulation error affecting the strength of its unlicensed ketamine oral solution.",
-   "hazardCategories": [
-    "other"
-   ],
-   "classification": "Class 4",
-   "severity": "low",
-   "firm": "Xeal Pharma",
-   "url": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56"
-  },
-  {
-   "agency": "MHRA",
-   "source": "uk-mhra",
-   "jurisdiction": "GB",
-   "recallId": "EL(26)A/55",
-   "date": "2026-12-16",
-   "title": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
-   "productType": "Medicines recall notification",
-   "productCategory": "drug",
-   "hazard": "Ascend Laboratories UK Ltd is recalling the Varenicline product as a precautionary measure due to low dissolution results that were identified during stability testing.",
-   "hazardCategories": [
-    "potency"
-   ],
-   "classification": "Class 3",
-   "severity": "low",
-   "firm": "Ascend Laboratories (UK) Limited",
-   "url": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55"
-  },
-  {
-   "agency": "FSA",
-   "source": "uk-fsa",
-   "jurisdiction": "GB",
-   "recallId": "FSA-AA-60-2026",
-   "date": "2026-12-16",
-   "title": "Theakston recalls Old Peculier 5.6% beer because of undeclared wheat",
-   "productType": "Allergy alert",
-   "productCategory": "food",
-   "hazard": "Allergen: Wheat\nThis product contains wheat making it a possible health risk for anyone with an allergy or intolerance to wheat.",
-   "hazardCategories": [
-    "undeclared-allergen"
-   ],
-   "classification": "AA",
-   "severity": "high",
-   "firm": "Theakston",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026"
-  },
-  {
-   "agency": "EC",
-   "source": "eu-safety-gate",
-   "jurisdiction": "EU",
-   "recallId": "SR/03811/26",
-   "date": "2026-12-16",
-   "title": "Earrings: Pieces PCLAJA 3-Pack Creol Earrings",
-   "productType": "Jewellery",
-   "productCategory": "consumer-product",
-   "hazard": "Chemical: The rate of nickel release is too high (measured value up to 0.57 µg/cm2/week). Nickel is a strong sensitiser and causes allergic reactions if present in articles that come into direct and prolonged contact with the skin. The pro…",
-   "hazardCategories": [
-    "chemical",
-    "regulatory-violation"
-   ],
-   "classification": "Serious risk",
-   "severity": "high",
-   "firm": "Pieces",
-   "url": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120106"
-  },
-  {
-   "agency": "NHTSA",
-   "source": "nhtsa",
-   "jurisdiction": "US",
-   "recallId": "26V818000",
-   "date": "2026-12-15",
-   "title": "Wheelchair Lift May Have Incorrectly Labeled Controller/FMVSS 403",
-   "productType": "Vehicle — EQUIPMENT ADAPTIVE/MOBILITY",
-   "productCategory": "vehicle",
-   "hazard": "An incorrectly labeled controller may lead to unintentionally selecting the wrong operation, increasing the risk of injury.",
-   "hazardCategories": [
-    "injury"
-   ],
-   "severity": "medium",
-   "firm": "Motor Coach Industries, Inc",
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V818000"
-  },
-  {
-   "agency": "NHTSA",
-   "source": "nhtsa",
-   "jurisdiction": "US",
-   "recallId": "26V819000",
-   "date": "2026-12-15",
-   "title": "Do Not Ride: Generator Wiring Connector May Overheat",
-   "productType": "Vehicle — ELECTRICAL SYSTEM",
-   "productCategory": "vehicle",
-   "hazard": "A short circuit may cause a fire, increasing the risk of injury or a crash.",
-   "hazardCategories": [
-    "injury",
-    "fire",
-    "crash"
-   ],
-   "classification": "Do not drive",
-   "severity": "high",
-   "firm": "Honda (American Honda Motor Co.)",
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V819000"
-  },
-  {
-   "agency": "MHRA",
-   "source": "uk-mhra",
-   "jurisdiction": "GB",
-   "recallId": "field-safety-notices-07-to-11-december-2026",
-   "date": "2026-12-15",
-   "title": "Field Safety Notices: 07 to 11 December 2026",
-   "productType": "Field safety notices",
-   "productCategory": "medical-device",
-   "hazard": "List of Field Safety Notices from 07 to 11 December 2026.",
-   "hazardCategories": [
-    "other"
-   ],
-   "url": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026"
-  },
-  {
-   "agency": "NHTSA",
-   "source": "nhtsa",
-   "jurisdiction": "US",
-   "recallId": "26V813000",
-   "date": "2026-12-14",
-   "title": "Vehicle May Roll Away/FMVSS 102, 114",
-   "productType": "Vehicle — ELECTRICAL SYSTEM",
-   "productCategory": "vehicle",
-   "hazard": "Without a visual or audible warning that the vehicle is not in Park, the driver may exit the vehicle without applying the parking brake, allowing the vehicle to roll away and increasing the risk of a crash.",
-   "hazardCategories": [
-    "fire",
-    "crash"
-   ],
-   "severity": "medium",
-   "firm": "Ford Motor Company",
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V813000"
-  },
-  {
-   "agency": "NHTSA",
-   "source": "nhtsa",
-   "jurisdiction": "US",
-   "recallId": "26V814000",
-   "date": "2026-12-14",
-   "title": "Front Passenger Air Bag May Deploy Improperly",
+   "recallId": "26V826000",
+   "date": "2026-12-17",
+   "title": "Driver Air Bag Inflator May Rupture",
    "productType": "Vehicle — AIR BAGS",
    "productCategory": "vehicle",
-   "hazard": "In a crash, an improperly deployed air bag can fail to protect the passenger or break the instrument panel, sending fragments into the vehicle. Either situation can increase the risk of injury.",
+   "hazard": "An inflator rupture may result in sharp metal fragments striking the driver or other occupants, resulting in serious injury or death.",
    "hazardCategories": [
     "injury",
-    "crash"
+    "foreign-matter"
    ],
    "severity": "medium",
-   "firm": "Ford Motor Company",
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V814000"
+   "firm": "General Motors, LLC",
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V826000"
   },
   {
    "agency": "NHTSA",
    "source": "nhtsa",
    "jurisdiction": "US",
-   "recallId": "26V815000",
-   "date": "2026-12-14",
-   "title": "Center High-Mounted Brake Light May Fail",
-   "productType": "Vehicle — EXTERIOR LIGHTING",
+   "recallId": "26V827000",
+   "date": "2026-12-17",
+   "title": "Print on Brake Fluid Reservoir and Tire Labels is Too Small/FMVSS 120",
+   "productType": "Vehicle — EQUIPMENT",
    "productCategory": "vehicle",
-   "hazard": "An inoperative center high-mounted brake light may fail to alert other drivers that the vehicle is braking, increasing the risk of a crash.",
+   "hazard": "Incorrectly sized lettering may be difficult to read, possibly resulting in the wrong type of brake fluid being added or incorrect tires being installed. Either of these situations may increase the risk of a crash.",
    "hazardCategories": [
     "crash"
    ],
    "severity": "medium",
-   "firm": "Ford Motor Company",
-   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V815000"
+   "firm": "BMW of North America, LLC",
+   "url": "https://www.nhtsa.gov/recalls?nhtsaId=26V827000"
   },
   {
    "agency": "FDA",
    "source": "fda-drug",
    "jurisdiction": "US",
-   "recallId": "D-0197-2027",
-   "date": "2026-12-09",
-   "title": "Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx only, Manufactured for: XL Care Pharmaceuticals, Inc. 242 South Culver Street,...",
+   "recallId": "D-0225-2027",
+   "date": "2026-12-16",
+   "title": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Dr...",
    "productType": "Drugs",
    "productCategory": "drug",
-   "hazard": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
-   "hazardCategories": [
-    "other"
-   ],
-   "classification": "Class II",
-   "severity": "medium",
-   "firm": "Evaric Pharmaceuticals Inc.",
-   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0197-2027%22"
-  },
-  {
-   "agency": "FDA",
-   "source": "fda-drug",
-   "jurisdiction": "US",
-   "recallId": "N/A",
-   "date": "2026-12-09",
-   "title": "Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx only, For Intramuscular, Subcutaneous or Intravenous, Distributed by: Glenmark...",
-   "productType": "Drugs",
-   "productCategory": "drug",
-   "hazard": "Defective Container: Glass ampul shatters when being opened.",
-   "hazardCategories": [
-    "other"
-   ],
-   "classification": "Not Yet Classified",
-   "firm": "GLENMARK PHARMACEUTICALS INC",
-   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22N%2FA%22"
-  },
-  {
-   "agency": "FDA",
-   "source": "fda-drug",
-   "jurisdiction": "US",
-   "recallId": "D-0196-2027",
-   "date": "2026-12-09",
-   "title": "10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 to 2 capsules per card, sold in various box configurations,  UPC 1 91645 85271 7",
-   "productType": "Drugs",
-   "productCategory": "drug",
-   "hazard": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+   "hazard": "CGMP Deviations",
    "hazardCategories": [
     "regulatory-violation"
    ],
-   "classification": "Class I",
-   "severity": "high",
-   "firm": "Game Changer Products, LLC",
-   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0196-2027%22"
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "EPM Packaging, Inc.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0225-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-drug",
+   "jurisdiction": "US",
+   "recallId": "D-0213-2027",
+   "date": "2026-12-16",
+   "title": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis...",
+   "productType": "Drugs",
+   "productCategory": "drug",
+   "hazard": "CGMP Deviations",
+   "hazardCategories": [
+    "regulatory-violation"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "EPM Packaging, Inc.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0213-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-device",
    "jurisdiction": "US",
-   "recallId": "Z-0581-2027",
-   "date": "2026-12-09",
-   "title": "Generic Name: RayOne Spheric  Generic Name: RayOne Spheric  Model/Catalog Number: RAO100C  Software Version: N/A  Product Description: The Rayner C-flex intr...",
+   "recallId": "Z-0635-2027",
+   "date": "2026-12-16",
+   "title": "Generic Name: Braided Polyglycolic Acid Polymers - PGA Sutures 3/8 Circle Reverse Cut;  Model/Catalog Number: 62513;  Software Version: N/A;  Product Descrip...",
    "productType": "Devices",
    "productCategory": "medical-device",
-   "hazard": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
+   "hazard": "The devices do not meet the endotoxin limits required by ANSI/AAMI ST72 and ISO 11737-3. The possible harms can include mild transient localized inflammation and transient low-grade fever.",
    "hazardCategories": [
     "other"
    ],
    "classification": "Class II",
    "severity": "medium",
-   "firm": "Rayner Intraocular Lenses Limited",
-   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0581-2027%22"
+   "firm": "Integra LifeSciences Corp. (NeuroSciences)",
+   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0635-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-drug",
+   "jurisdiction": "US",
+   "recallId": "D-0216-2027",
+   "date": "2026-12-16",
+   "title": "Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Pr...",
+   "productType": "Drugs",
+   "productCategory": "drug",
+   "hazard": "CGMP Deviations",
+   "hazardCategories": [
+    "regulatory-violation"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "EPM Packaging, Inc.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0216-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-device",
    "jurisdiction": "US",
-   "recallId": "Z-0529-2027",
-   "date": "2026-12-09",
-   "title": "ButterflyBVM Single-Use Bag-Valve-Mask Resuscitator     (Correction-continued use with Pre-Use Test)    ButterflyBVM, READY R300/R308  ButterflyBVM A100/A108...",
+   "recallId": "Z-0642-2027",
+   "date": "2026-12-16",
+   "title": "Accell Connexus Putty 2.5cc  REF: 02-3000-025",
    "productType": "Devices",
    "productCategory": "medical-device",
-   "hazard": "A hole may develop in the bellows. If this happens, tidal volume can leak from the device instead of reaching the patient, causing inadequate ventilation and hypoxia.",
+   "hazard": "Plastic particulates may be present in bone putty.",
+   "hazardCategories": [
+    "impurity"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "IsoTis OrthoBiologics, Inc.",
+   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0642-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-drug",
+   "jurisdiction": "US",
+   "recallId": "D-0218-2027",
+   "date": "2026-12-16",
+   "title": "Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7",
+   "productType": "Drugs",
+   "productCategory": "drug",
+   "hazard": "CGMP Deviations",
+   "hazardCategories": [
+    "regulatory-violation"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "EPM Packaging, Inc.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0218-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-device",
+   "jurisdiction": "US",
+   "recallId": "Z-0596-2027",
+   "date": "2026-12-16",
+   "title": "BV Endura 2.2 Model 718074,   BV Endura 2.3 Model 718075,  BV Pulsera 2.2 Model 718094,  BV Pulsera 2.3 Model 718095.",
+   "productType": "Devices",
+   "productCategory": "medical-device",
+   "hazard": "Philips has become aware of a potential safety issue with the hand switch used with the Zenition 90,  Zenition 70, Zenition 50, Zenition 30, Veradius, Veradius Neo, Veradius Unity, BV Pulsera and BV Endura  systems where there is a possibi…",
    "hazardCategories": [
     "other"
    ],
-   "classification": "Class I",
-   "severity": "high",
-   "firm": "COMPACT MEDICAL INC.",
-   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0529-2027%22"
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "PHILIPS MEDICAL SYSTEMS NEDERLAND B.V.",
+   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0596-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-drug",
+   "jurisdiction": "US",
+   "recallId": "D-0208-2027",
+   "date": "2026-12-16",
+   "title": "Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; NDC:...",
+   "productType": "Drugs",
+   "productCategory": "drug",
+   "hazard": "CGMP Deviations",
+   "hazardCategories": [
+    "regulatory-violation"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "EPM Packaging, Inc.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0208-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-device",
    "jurisdiction": "US",
-   "recallId": "Z-0583-2027",
-   "date": "2026-12-09",
-   "title": "BIOFIRE Blood Culture Identification 2 (BCID2) Panel, 30 pack, REF: RFIT-ASY-0147",
+   "recallId": "Z-0641-2027",
+   "date": "2026-12-16",
+   "title": "Accell Connexus Putty 1cc  REF: 02-3000-010",
    "productType": "Devices",
    "productCategory": "medical-device",
-   "hazard": "Test for detection and identification of bacterial and yeast nucleic acids and genetic determinants associated with antimicrobial resistance have increased risk of false negative results, which may may lead to delayed recognition of pathog…",
+   "hazard": "Plastic particulates may be present in bone putty.",
    "hazardCategories": [
-    "pathogen"
+    "impurity"
    ],
    "classification": "Class II",
    "severity": "medium",
-   "firm": "BioFire Diagnostics, LLC",
-   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0583-2027%22"
+   "firm": "IsoTis OrthoBiologics, Inc.",
+   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0641-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-drug",
+   "jurisdiction": "US",
+   "recallId": "D-0202-2027",
+   "date": "2026-12-16",
+   "title": "Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by: ...",
+   "productType": "Drugs",
+   "productCategory": "drug",
+   "hazard": "CGMP Deviations; presence of Nitrosamine Drug Substance Related Impurity (NDSRI), N-nitroso-prazosin Impurity C, above the FDA acceptable intake limit.",
+   "hazardCategories": [
+    "impurity",
+    "regulatory-violation"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "Granules Pharmaceuticals Inc.",
+   "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0202-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-device",
    "jurisdiction": "US",
-   "recallId": "Z-0582-2027",
-   "date": "2026-12-09",
-   "title": "Generic Name: RayOne EMV  Generic Name: RayOne EMV  Model/Catalog Number: RAO200E  Software Version: N/A  Product Description: Rayner 200E EMV Intraocular le...",
+   "recallId": "Z-0601-2027",
+   "date": "2026-12-16",
+   "title": "Virata Navigation Instrument Set-Alpha, REF: AVIRATANAVIGATION, containing Navigation INST Tray, Level 1, REF: TL3-00000002, and/or Navigation INST Tray, Lev...",
    "productType": "Devices",
    "productCategory": "medical-device",
-   "hazard": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
+   "hazard": "Spinal fixation system sets may contain tray inserts with silkscreen markings that have delaminated and peeled off causing particulate debris that may adhere to implants and instruments within the set, which may cause a foreign body reacti…",
    "hazardCategories": [
-    "other"
+    "foreign-matter",
+    "impurity"
    ],
    "classification": "Class II",
    "severity": "medium",
-   "firm": "Rayner Intraocular Lenses Limited",
-   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0582-2027%22"
+   "firm": "SEASPINE ORTHOPEDICS CORPORATION",
+   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0601-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-device",
    "jurisdiction": "US",
-   "recallId": "Z-0569-2027",
-   "date": "2026-12-09",
-   "title": "GENERAL PACK;  Model/Catalog Number: VAMH009-05;  Software Version: No;  Product Description: Convenience Kit;  Component: No;",
+   "recallId": "Z-0645-2027",
+   "date": "2026-12-16",
+   "title": "OsteoSurge 100 Putty, 1cc   REF:  56300010",
    "productType": "Devices",
    "productCategory": "medical-device",
-   "hazard": "Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents.",
+   "hazard": "Plastic particulates may be present in bone putty.",
    "hazardCategories": [
-    "sterility"
+    "impurity"
    ],
    "classification": "Class II",
    "severity": "medium",
-   "firm": "AVID Medical, Inc.",
-   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0569-2027%22"
+   "firm": "IsoTis OrthoBiologics, Inc.",
+   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0645-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-food",
    "jurisdiction": "US",
-   "recallId": "H-0239-2027",
-   "date": "2026-12-09",
-   "title": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+   "recallId": "H-0264-2027",
+   "date": "2026-12-16",
+   "title": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated.  Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, Soy Sauce, Hondas...",
    "productType": "Food",
    "productCategory": "food",
-   "hazard": "Foreign object: potential metal shavings",
+   "hazard": "Undeclared Wheat. Contains statement does not declare soy.",
    "hazardCategories": [
-    "foreign-matter"
+    "undeclared-allergen"
    ],
    "classification": "Class II",
    "severity": "medium",
-   "firm": "The H.T. Hackney Company",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0239-2027%22"
-  },
-  {
-   "agency": "FDA",
-   "source": "fda-device",
-   "jurisdiction": "US",
-   "recallId": "Z-0497-2027",
-   "date": "2026-12-09",
-   "title": "Cardiosave Rescue IABP. Product Code: 0998-00-0800-83.",
-   "productType": "Devices",
-   "productCategory": "medical-device",
-   "hazard": "Potential issue that may cause an Autofill Failure Alarm and may prevent therapy from starting or continuing.",
-   "hazardCategories": [
-    "other"
-   ],
-   "classification": "Class I",
-   "severity": "high",
-   "firm": "Datascope Corp.",
-   "url": "https://api.fda.gov/device/enforcement.json?search=recall_number:%22Z-0497-2027%22"
+   "firm": "Joonsung Trading, Inc.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0264-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-food",
    "jurisdiction": "US",
-   "recallId": "H-0247-2027",
-   "date": "2026-12-09",
-   "title": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 L...",
+   "recallId": "H-0273-2027",
+   "date": "2026-12-16",
+   "title": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg\tBest by Date 03/25",
    "productType": "Food",
    "productCategory": "food",
-   "hazard": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+   "hazard": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
    "hazardCategories": [
     "pathogen",
     "contamination"
    ],
    "classification": "Class I",
    "severity": "high",
-   "firm": "SK Food Group",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0247-2027%22"
+   "firm": "FRESHPOINT CENTRAL FLORIDA, INC.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0273-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-food",
    "jurisdiction": "US",
-   "recallId": "H-0249-2027",
-   "date": "2026-12-09",
-   "title": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945.  Packaged in trays with clear plastic...",
+   "recallId": "H-0272-2027",
+   "date": "2026-12-16",
+   "title": "Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Bacon Egg, Best by Date 3/25",
    "productType": "Food",
    "productCategory": "food",
-   "hazard": "Potential listeria monocytogenes contamination",
+   "hazard": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
    "hazardCategories": [
     "pathogen",
     "contamination"
    ],
-   "classification": "Class II",
-   "severity": "medium",
-   "firm": "Van-Lang Enterprises, Inc.",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0249-2027%22"
+   "classification": "Class I",
+   "severity": "high",
+   "firm": "FRESHPOINT CENTRAL FLORIDA, INC.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0272-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-food",
    "jurisdiction": "US",
-   "recallId": "H-0242-2027",
-   "date": "2026-12-09",
-   "title": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise...",
+   "recallId": "H-0293-2027",
+   "date": "2026-12-16",
+   "title": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerated CRAFT KITCHENS MA...",
    "productType": "Food",
    "productCategory": "food",
-   "hazard": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+   "hazard": "Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken.",
+   "hazardCategories": [
+    "other"
+   ],
+   "classification": "Class II",
+   "severity": "medium",
+   "firm": "Craft Kitchen, LLC",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0293-2027%22"
+  },
+  {
+   "agency": "FDA",
+   "source": "fda-food",
+   "jurisdiction": "US",
+   "recallId": "H-0289-2027",
+   "date": "2026-12-16",
+   "title": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90).  Caffeinated peppermint mint labeled as a dietary supplement, containing natural caf...",
+   "productType": "Food",
+   "productCategory": "food",
+   "hazard": "Calcium stearate and sucralose are not listed in the ingredients statement.",
    "hazardCategories": [
     "other"
    ],
    "classification": "Class III",
    "severity": "low",
-   "firm": "SIMPLOT GLOBAL FOOD LLC",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0242-2027%22"
+   "firm": "Neurogum, Inc.",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0289-2027%22"
   },
   {
    "agency": "FDA",
    "source": "fda-food",
    "jurisdiction": "US",
-   "recallId": "H-0262-2027",
-   "date": "2026-12-09",
-   "title": "a.) FAMILY FARMSTEAD brand RAW CHEDDAR; MILD; AGED 3+ MONTHS; A2/A2: EASIER TO DIGEST; 100% GRASS FED; 8oz. (226g); INGREDIENTS: UNPASTEURIZED MILK*, SALT, C...",
+   "recallId": "H-0285-2027",
+   "date": "2026-12-16",
+   "title": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298123",
    "productType": "Food",
    "productCategory": "food",
-   "hazard": "Product may be contaminated with Listeria monocytogenes.",
+   "hazard": "wheat cross-contact contamination",
    "hazardCategories": [
-    "pathogen",
     "contamination"
    ],
    "classification": "Class II",
    "severity": "medium",
-   "firm": "Family Farmstead Dairy, LLC",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0262-2027%22"
-  },
-  {
-   "agency": "FDA",
-   "source": "fda-food",
-   "jurisdiction": "US",
-   "recallId": "N/A",
-   "date": "2026-12-09",
-   "title": "United Nutra Superior Formulations Pre-Formance Black Extreme Preworkout powder 390 gm, Fruit Smoothie, UPC 725272730843",
-   "productType": "Food",
-   "productCategory": "food",
-   "hazard": "Product  contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
-   "hazardCategories": [
-    "other"
-   ],
-   "classification": "Not Yet Classified",
-   "firm": "Advanced Nutritional Supplements LLC",
-   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22N%2FA%22"
+   "firm": "HUEL INC",
+   "url": "https://api.fda.gov/food/enforcement.json?search=recall_number:%22H-0285-2027%22"
   }
  ]
 }
